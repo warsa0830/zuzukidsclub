@@ -1,0 +1,26 @@
+# build output
+node_modules/
+dist/
+target/
+backend/src/main/resources/static/assets/
+# secrets and local settings - NEVER commit these
+.env
+*.env
+!.env.example
+application-local.properties
+*.pem
+*.key
+deploy_key*
+# runtime files
+uploads/
+data/
+backups/
+*.sql
+*.sql.gz
+*.log
+# editors / OS
+.idea/
+.vscode/
+*.iml
+.DS_Store
+Thumbs.db

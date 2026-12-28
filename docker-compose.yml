@@ -1,0 +1,17 @@
+# MySQL for local development:   docker compose up -d
+services:
+  mysql:
+    image: mysql:8.4
+    container_name: toys-mysql
+    restart: unless-stopped
+    environment:
+      MYSQL_ROOT_PASSWORD: ${DB_PASSWORD:-toys123}
+      MYSQL_DATABASE: toysdb
+      TZ: Asia/Kolkata
+    command: ["--character-set-server=utf8mb4", "--collation-server=utf8mb4_unicode_ci"]
+    ports:
+      - "3306:3306"
+    volumes:
+      - toys-mysql-data:/var/lib/mysql
+volumes:
+  toys-mysql-data:

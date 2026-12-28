@@ -1,0 +1,16 @@
+[Unit]
+Description=ZuzuKidsClub shop
+After=network.target mysql.service
+
+[Service]
+User=ubuntu
+WorkingDirectory=/opt/zuzukidsclub
+EnvironmentFile=/etc/zuzukidsclub.env
+ExecStart=/usr/bin/java -Xms256m -Xmx640m -jar /opt/zuzukidsclub/app.jar
+Restart=always
+RestartSec=5
+# the shop only needs to listen locally; nginx is the public door
+NoNewPrivileges=true
+
+[Install]
+WantedBy=multi-user.target

@@ -1,0 +1,1702 @@
+[
+ {
+  "sku": "DEMO-001",
+  "name": "Sample Action Figures 1",
+  "brand": "Sample Brand A",
+  "category": "Action Toys & Vehicles",
+  "subCategory": "Action Figures",
+  "emoji": "🦸",
+  "price": 299,
+  "mrp": 388,
+  "stock": 10,
+  "min": 0,
+  "max": 2,
+  "description": "Sample product. Replace the name, price, photos and stock before selling.",
+  "images": [
+   "/demo/DEMO-001.jpg"
+  ]
+ },
+ {
+  "sku": "DEMO-002",
+  "name": "Sample Action Figures 2",
+  "brand": "Sample Brand B",
+  "category": "Action Toys & Vehicles",
+  "subCategory": "Action Figures",
+  "emoji": "🤖",
+  "price": 649,
+  "mrp": 973,
+  "stock": 10,
+  "min": 2,
+  "max": 5,
+  "description": "Sample product. Replace the name, price, photos and stock before selling.",
+  "images": [
+   "/demo/DEMO-002.jpg"
+  ]
+ },
+ {
+  "sku": "DEMO-003",
+  "name": "Sample Action Figures 3",
+  "brand": "Sample Brand A",
+  "category": "Action Toys & Vehicles",
+  "subCategory": "Action Figures",
+  "emoji": "🦖",
+  "price": 999,
+  "mrp": 1698,
+  "stock": 10,
+  "min": 5,
+  "max": 8,
+  "description": "Sample product. Replace the name, price, photos and stock before selling.",
+  "images": [
+   "/demo/DEMO-003.jpg"
+  ]
+ },
+ {
+  "sku": "DEMO-004",
+  "name": "Sample Action Figures 4",
+  "brand": "Sample Brand B",
+  "category": "Action Toys & Vehicles",
+  "subCategory": "Action Figures",
+  "emoji": "🥷",
+  "price": 1499,
+  "mrp": 2998,
+  "stock": 10,
+  "min": 8,
+  "max": 14,
+  "description": "Sample product. Replace the name, price, photos and stock before selling.",
+  "images": [
+   "/demo/DEMO-004.jpg"
+  ]
+ },
+ {
+  "sku": "DEMO-005",
+  "name": "Sample Vehicles & Tracksets 1",
+  "brand": "Sample Brand A",
+  "category": "Action Toys & Vehicles",
+  "subCategory": "Vehicles & Tracksets",
+  "emoji": "🚗",
+  "price": 299,
+  "mrp": 388,
+  "stock": 10,
+  "min": 0,
+  "max": 2,
+  "description": "Sample product. Replace the name, price, photos and stock before selling.",
+  "images": [
+   "/demo/DEMO-005.jpg"
+  ]
+ },
+ {
+  "sku": "DEMO-006",
+  "name": "Sample Vehicles & Tracksets 2",
+  "brand": "Sample Brand B",
+  "category": "Action Toys & Vehicles",
+  "subCategory": "Vehicles & Tracksets",
+  "emoji": "🚓",
+  "price": 649,
+  "mrp": 973,
+  "stock": 10,
+  "min": 2,
+  "max": 5,
+  "description": "Sample product. Replace the name, price, photos and stock before selling.",
+  "images": [
+   "/demo/DEMO-006.jpg"
+  ]
+ },
+ {
+  "sku": "DEMO-007",
+  "name": "Sample Vehicles & Tracksets 3",
+  "brand": "Sample Brand A",
+  "category": "Action Toys & Vehicles",
+  "subCategory": "Vehicles & Tracksets",
+  "emoji": "🚒",
+  "price": 999,
+  "mrp": 1698,
+  "stock": 10,
+  "min": 5,
+  "max": 8,
+  "description": "Sample product. Replace the name, price, photos and stock before selling.",
+  "images": [
+   "/demo/DEMO-007.jpg"
+  ]
+ },
+ {
+  "sku": "DEMO-008",
+  "name": "Sample Vehicles & Tracksets 4",
+  "brand": "Sample Brand B",
+  "category": "Action Toys & Vehicles",
+  "subCategory": "Vehicles & Tracksets",
+  "emoji": "🚂",
+  "price": 1499,
+  "mrp": 2998,
+  "stock": 10,
+  "min": 8,
+  "max": 14,
+  "description": "Sample product. Replace the name, price, photos and stock before selling.",
+  "images": [
+   "/demo/DEMO-008.jpg"
+  ]
+ },
+ {
+  "sku": "DEMO-009",
+  "name": "Sample Blasters & Accessories 1",
+  "brand": "Sample Brand A",
+  "category": "Action Toys & Vehicles",
+  "subCategory": "Blasters & Accessories",
+  "emoji": "🔫",
+  "price": 299,
+  "mrp": 388,
+  "stock": 10,
+  "min": 0,
+  "max": 2,
+  "description": "Sample product. Replace the name, price, photos and stock before selling.",
+  "images": [
+   "/demo/DEMO-009.jpg"
+  ]
+ },
+ {
+  "sku": "DEMO-010",
+  "name": "Sample Blasters & Accessories 2",
+  "brand": "Sample Brand B",
+  "category": "Action Toys & Vehicles",
+  "subCategory": "Blasters & Accessories",
+  "emoji": "🎯",
+  "price": 649,
+  "mrp": 973,
+  "stock": 10,
+  "min": 2,
+  "max": 5,
+  "description": "Sample product. Replace the name, price, photos and stock before selling.",
+  "images": [
+   "/demo/DEMO-010.jpg"
+  ]
+ },
+ {
+  "sku": "DEMO-011",
+  "name": "Sample Blasters & Accessories 3",
+  "brand": "Sample Brand A",
+  "category": "Action Toys & Vehicles",
+  "subCategory": "Blasters & Accessories",
+  "emoji": "💦",
+  "price": 999,
+  "mrp": 1698,
+  "stock": 10,
+  "min": 5,
+  "max": 8,
+  "description": "Sample product. Replace the name, price, photos and stock before selling.",
+  "images": [
+   "/demo/DEMO-011.jpg"
+  ]
+ },
+ {
+  "sku": "DEMO-012",
+  "name": "Sample Blasters & Accessories 4",
+  "brand": "Sample Brand B",
+  "category": "Action Toys & Vehicles",
+  "subCategory": "Blasters & Accessories",
+  "emoji": "🏹",
+  "price": 1499,
+  "mrp": 2998,
+  "stock": 10,
+  "min": 8,
+  "max": 14,
+  "description": "Sample product. Replace the name, price, photos and stock before selling.",
+  "images": [
+   "/demo/DEMO-012.jpg"
+  ]
+ },
+ {
+  "sku": "DEMO-013",
+  "name": "Sample Activity Kits 1",
+  "brand": "Sample Brand A",
+  "category": "Art & Craft",
+  "subCategory": "Activity Kits",
+  "emoji": "🎨",
+  "price": 299,
+  "mrp": 388,
+  "stock": 10,
+  "min": 2,
+  "max": 5,
+  "description": "Sample product. Replace the name, price, photos and stock before selling.",
+  "images": [
+   "/demo/DEMO-013.jpg"
+  ]
+ },
+ {
+  "sku": "DEMO-014",
+  "name": "Sample Activity Kits 2",
+  "brand": "Sample Brand B",
+  "category": "Art & Craft",
+  "subCategory": "Activity Kits",
+  "emoji": "🖍️",
+  "price": 649,
+  "mrp": 973,
+  "stock": 10,
+  "min": 5,
+  "max": 8,
+  "description": "Sample product. Replace the name, price, photos and stock before selling.",
+  "images": [
+   "/demo/DEMO-014.jpg"
+  ]
+ },
+ {
+  "sku": "DEMO-015",
+  "name": "Sample Activity Kits 3",
+  "brand": "Sample Brand A",
+  "category": "Art & Craft",
+  "subCategory": "Activity Kits",
+  "emoji": "✂️",
+  "price": 999,
+  "mrp": 1698,
+  "stock": 10,
+  "min": 8,
+  "max": 14,
+  "description": "Sample product. Replace the name, price, photos and stock before selling.",
+  "images": [
+   "/demo/DEMO-015.jpg"
+  ]
+ },
+ {
+  "sku": "DEMO-016",
+  "name": "Sample Activity Kits 4",
+  "brand": "Sample Brand B",
+  "category": "Art & Craft",
+  "subCategory": "Activity Kits",
+  "emoji": "🖌️",
+  "price": 1499,
+  "mrp": 2998,
+  "stock": 10,
+  "min": 0,
+  "max": 2,
+  "description": "Sample product. Replace the name, price, photos and stock before selling.",
+  "images": [
+   "/demo/DEMO-016.jpg"
+  ]
+ },
+ {
+  "sku": "DEMO-017",
+  "name": "Sample STEAM 1",
+  "brand": "Sample Brand A",
+  "category": "Art & Craft",
+  "subCategory": "STEAM",
+  "emoji": "🔬",
+  "price": 299,
+  "mrp": 388,
+  "stock": 10,
+  "min": 2,
+  "max": 5,
+  "description": "Sample product. Replace the name, price, photos and stock before selling.",
+  "images": [
+   "/demo/DEMO-017.jpg"
+  ]
+ },
+ {
+  "sku": "DEMO-018",
+  "name": "Sample STEAM 2",
+  "brand": "Sample Brand B",
+  "category": "Art & Craft",
+  "subCategory": "STEAM",
+  "emoji": "🔭",
+  "price": 649,
+  "mrp": 973,
+  "stock": 10,
+  "min": 5,
+  "max": 8,
+  "description": "Sample product. Replace the name, price, photos and stock before selling.",
+  "images": [
+   "/demo/DEMO-018.jpg"
+  ]
+ },
+ {
+  "sku": "DEMO-019",
+  "name": "Sample STEAM 3",
+  "brand": "Sample Brand A",
+  "category": "Art & Craft",
+  "subCategory": "STEAM",
+  "emoji": "🧲",
+  "price": 999,
+  "mrp": 1698,
+  "stock": 10,
+  "min": 8,
+  "max": 14,
+  "description": "Sample product. Replace the name, price, photos and stock before selling.",
+  "images": [
+   "/demo/DEMO-019.jpg"
+  ]
+ },
+ {
+  "sku": "DEMO-020",
+  "name": "Sample STEAM 4",
+  "brand": "Sample Brand B",
+  "category": "Art & Craft",
+  "subCategory": "STEAM",
+  "emoji": "🧪",
+  "price": 1499,
+  "mrp": 2998,
+  "stock": 10,
+  "min": 0,
+  "max": 2,
+  "description": "Sample product. Replace the name, price, photos and stock before selling.",
+  "images": [
+   "/demo/DEMO-020.jpg"
+  ]
+ },
+ {
+  "sku": "DEMO-021",
+  "name": "Sample Building 1",
+  "brand": "Sample Brand A",
+  "category": "Construction & Building",
+  "subCategory": "Building",
+  "emoji": "🧱",
+  "price": 299,
+  "mrp": 388,
+  "stock": 10,
+  "min": 5,
+  "max": 8,
+  "description": "Sample product. Replace the name, price, photos and stock before selling.",
+  "images": [
+   "/demo/DEMO-021.jpg"
+  ]
+ },
+ {
+  "sku": "DEMO-022",
+  "name": "Sample Building 2",
+  "brand": "Sample Brand B",
+  "category": "Construction & Building",
+  "subCategory": "Building",
+  "emoji": "🏰",
+  "price": 649,
+  "mrp": 973,
+  "stock": 10,
+  "min": 8,
+  "max": 14,
+  "description": "Sample product. Replace the name, price, photos and stock before selling.",
+  "images": [
+   "/demo/DEMO-022.jpg"
+  ]
+ },
+ {
+  "sku": "DEMO-023",
+  "name": "Sample Building 3",
+  "brand": "Sample Brand A",
+  "category": "Construction & Building",
+  "subCategory": "Building",
+  "emoji": "🏠",
+  "price": 999,
+  "mrp": 1698,
+  "stock": 10,
+  "min": 0,
+  "max": 2,
+  "description": "Sample product. Replace the name, price, photos and stock before selling.",
+  "images": [
+   "/demo/DEMO-023.jpg"
+  ]
+ },
+ {
+  "sku": "DEMO-024",
+  "name": "Sample Building 4",
+  "brand": "Sample Brand B",
+  "category": "Construction & Building",
+  "subCategory": "Building",
+  "emoji": "🗼",
+  "price": 1499,
+  "mrp": 2998,
+  "stock": 10,
+  "min": 2,
+  "max": 5,
+  "description": "Sample product. Replace the name, price, photos and stock before selling.",
+  "images": [
+   "/demo/DEMO-024.jpg"
+  ]
+ },
+ {
+  "sku": "DEMO-025",
+  "name": "Sample Construction 1",
+  "brand": "Sample Brand A",
+  "category": "Construction & Building",
+  "subCategory": "Construction",
+  "emoji": "🚜",
+  "price": 299,
+  "mrp": 388,
+  "stock": 10,
+  "min": 5,
+  "max": 8,
+  "description": "Sample product. Replace the name, price, photos and stock before selling.",
+  "images": [
+   "/demo/DEMO-025.jpg"
+  ]
+ },
+ {
+  "sku": "DEMO-026",
+  "name": "Sample Construction 2",
+  "brand": "Sample Brand B",
+  "category": "Construction & Building",
+  "subCategory": "Construction",
+  "emoji": "🏗️",
+  "price": 649,
+  "mrp": 973,
+  "stock": 10,
+  "min": 8,
+  "max": 14,
+  "description": "Sample product. Replace the name, price, photos and stock before selling.",
+  "images": [
+   "/demo/DEMO-026.jpg"
+  ]
+ },
+ {
+  "sku": "DEMO-027",
+  "name": "Sample Construction 3",
+  "brand": "Sample Brand A",
+  "category": "Construction & Building",
+  "subCategory": "Construction",
+  "emoji": "🚚",
+  "price": 999,
+  "mrp": 1698,
+  "stock": 10,
+  "min": 0,
+  "max": 2,
+  "description": "Sample product. Replace the name, price, photos and stock before selling.",
+  "images": [
+   "/demo/DEMO-027.jpg"
+  ]
+ },
+ {
+  "sku": "DEMO-028",
+  "name": "Sample Construction 4",
+  "brand": "Sample Brand B",
+  "category": "Construction & Building",
+  "subCategory": "Construction",
+  "emoji": "🚧",
+  "price": 1499,
+  "mrp": 2998,
+  "stock": 10,
+  "min": 2,
+  "max": 5,
+  "description": "Sample product. Replace the name, price, photos and stock before selling.",
+  "images": [
+   "/demo/DEMO-028.jpg"
+  ]
+ },
+ {
+  "sku": "DEMO-029",
+  "name": "Sample Dolls & Playsets 1",
+  "brand": "Sample Brand A",
+  "category": "Dolls & Roleplay",
+  "subCategory": "Dolls & Playsets",
+  "emoji": "🪆",
+  "price": 299,
+  "mrp": 388,
+  "stock": 10,
+  "min": 8,
+  "max": 14,
+  "description": "Sample product. Replace the name, price, photos and stock before selling.",
+  "images": [
+   "/demo/DEMO-029.jpg"
+  ]
+ },
+ {
+  "sku": "DEMO-030",
+  "name": "Sample Dolls & Playsets 2",
+  "brand": "Sample Brand B",
+  "category": "Dolls & Roleplay",
+  "subCategory": "Dolls & Playsets",
+  "emoji": "👸",
+  "price": 649,
+  "mrp": 973,
+  "stock": 10,
+  "min": 0,
+  "max": 2,
+  "description": "Sample product. Replace the name, price, photos and stock before selling.",
+  "images": [
+   "/demo/DEMO-030.jpg"
+  ]
+ },
+ {
+  "sku": "DEMO-031",
+  "name": "Sample Dolls & Playsets 3",
+  "brand": "Sample Brand A",
+  "category": "Dolls & Roleplay",
+  "subCategory": "Dolls & Playsets",
+  "emoji": "🏡",
+  "price": 999,
+  "mrp": 1698,
+  "stock": 10,
+  "min": 2,
+  "max": 5,
+  "description": "Sample product. Replace the name, price, photos and stock before selling.",
+  "images": [
+   "/demo/DEMO-031.jpg"
+  ]
+ },
+ {
+  "sku": "DEMO-032",
+  "name": "Sample Dolls & Playsets 4",
+  "brand": "Sample Brand B",
+  "category": "Dolls & Roleplay",
+  "subCategory": "Dolls & Playsets",
+  "emoji": "🎀",
+  "price": 1499,
+  "mrp": 2998,
+  "stock": 10,
+  "min": 5,
+  "max": 8,
+  "description": "Sample product. Replace the name, price, photos and stock before selling.",
+  "images": [
+   "/demo/DEMO-032.jpg"
+  ]
+ },
+ {
+  "sku": "DEMO-033",
+  "name": "Sample Roleplay 1",
+  "brand": "Sample Brand A",
+  "category": "Dolls & Roleplay",
+  "subCategory": "Roleplay",
+  "emoji": "🩺",
+  "price": 299,
+  "mrp": 388,
+  "stock": 10,
+  "min": 8,
+  "max": 14,
+  "description": "Sample product. Replace the name, price, photos and stock before selling.",
+  "images": [
+   "/demo/DEMO-033.jpg"
+  ]
+ },
+ {
+  "sku": "DEMO-034",
+  "name": "Sample Roleplay 2",
+  "brand": "Sample Brand B",
+  "category": "Dolls & Roleplay",
+  "subCategory": "Roleplay",
+  "emoji": "🍳",
+  "price": 649,
+  "mrp": 973,
+  "stock": 10,
+  "min": 0,
+  "max": 2,
+  "description": "Sample product. Replace the name, price, photos and stock before selling.",
+  "images": [
+   "/demo/DEMO-034.jpg"
+  ]
+ },
+ {
+  "sku": "DEMO-035",
+  "name": "Sample Roleplay 3",
+  "brand": "Sample Brand A",
+  "category": "Dolls & Roleplay",
+  "subCategory": "Roleplay",
+  "emoji": "🧰",
+  "price": 999,
+  "mrp": 1698,
+  "stock": 10,
+  "min": 2,
+  "max": 5,
+  "description": "Sample product. Replace the name, price, photos and stock before selling.",
+  "images": [
+   "/demo/DEMO-035.jpg"
+  ]
+ },
+ {
+  "sku": "DEMO-036",
+  "name": "Sample Roleplay 4",
+  "brand": "Sample Brand B",
+  "category": "Dolls & Roleplay",
+  "subCategory": "Roleplay",
+  "emoji": "👑",
+  "price": 1499,
+  "mrp": 2998,
+  "stock": 10,
+  "min": 5,
+  "max": 8,
+  "description": "Sample product. Replace the name, price, photos and stock before selling.",
+  "images": [
+   "/demo/DEMO-036.jpg"
+  ]
+ },
+ {
+  "sku": "DEMO-037",
+  "name": "Sample Board & Card Games 1",
+  "brand": "Sample Brand A",
+  "category": "Games & Puzzles",
+  "subCategory": "Board & Card Games",
+  "emoji": "🎲",
+  "price": 299,
+  "mrp": 388,
+  "stock": 10,
+  "min": 0,
+  "max": 2,
+  "description": "Sample product. Replace the name, price, photos and stock before selling.",
+  "images": [
+   "/demo/DEMO-037.jpg"
+  ]
+ },
+ {
+  "sku": "DEMO-038",
+  "name": "Sample Board & Card Games 2",
+  "brand": "Sample Brand B",
+  "category": "Games & Puzzles",
+  "subCategory": "Board & Card Games",
+  "emoji": "♟️",
+  "price": 649,
+  "mrp": 973,
+  "stock": 10,
+  "min": 2,
+  "max": 5,
+  "description": "Sample product. Replace the name, price, photos and stock before selling.",
+  "images": [
+   "/demo/DEMO-038.jpg"
+  ]
+ },
+ {
+  "sku": "DEMO-039",
+  "name": "Sample Board & Card Games 3",
+  "brand": "Sample Brand A",
+  "category": "Games & Puzzles",
+  "subCategory": "Board & Card Games",
+  "emoji": "🃏",
+  "price": 999,
+  "mrp": 1698,
+  "stock": 10,
+  "min": 5,
+  "max": 8,
+  "description": "Sample product. Replace the name, price, photos and stock before selling.",
+  "images": [
+   "/demo/DEMO-039.jpg"
+  ]
+ },
+ {
+  "sku": "DEMO-040",
+  "name": "Sample Board & Card Games 4",
+  "brand": "Sample Brand B",
+  "category": "Games & Puzzles",
+  "subCategory": "Board & Card Games",
+  "emoji": "🎯",
+  "price": 1499,
+  "mrp": 2998,
+  "stock": 10,
+  "min": 8,
+  "max": 14,
+  "description": "Sample product. Replace the name, price, photos and stock before selling.",
+  "images": [
+   "/demo/DEMO-040.jpg"
+  ]
+ },
+ {
+  "sku": "DEMO-041",
+  "name": "Sample Puzzles 1",
+  "brand": "Sample Brand A",
+  "category": "Games & Puzzles",
+  "subCategory": "Puzzles",
+  "emoji": "🧩",
+  "price": 299,
+  "mrp": 388,
+  "stock": 10,
+  "min": 0,
+  "max": 2,
+  "description": "Sample product. Replace the name, price, photos and stock before selling.",
+  "images": [
+   "/demo/DEMO-041.jpg"
+  ]
+ },
+ {
+  "sku": "DEMO-042",
+  "name": "Sample Puzzles 2",
+  "brand": "Sample Brand B",
+  "category": "Games & Puzzles",
+  "subCategory": "Puzzles",
+  "emoji": "🔷",
+  "price": 649,
+  "mrp": 973,
+  "stock": 10,
+  "min": 2,
+  "max": 5,
+  "description": "Sample product. Replace the name, price, photos and stock before selling.",
+  "images": [
+   "/demo/DEMO-042.jpg"
+  ]
+ },
+ {
+  "sku": "DEMO-043",
+  "name": "Sample Puzzles 3",
+  "brand": "Sample Brand A",
+  "category": "Games & Puzzles",
+  "subCategory": "Puzzles",
+  "emoji": "🗺️",
+  "price": 999,
+  "mrp": 1698,
+  "stock": 10,
+  "min": 5,
+  "max": 8,
+  "description": "Sample product. Replace the name, price, photos and stock before selling.",
+  "images": [
+   "/demo/DEMO-043.jpg"
+  ]
+ },
+ {
+  "sku": "DEMO-044",
+  "name": "Sample Puzzles 4",
+  "brand": "Sample Brand B",
+  "category": "Games & Puzzles",
+  "subCategory": "Puzzles",
+  "emoji": "🔢",
+  "price": 1499,
+  "mrp": 2998,
+  "stock": 10,
+  "min": 8,
+  "max": 14,
+  "description": "Sample product. Replace the name, price, photos and stock before selling.",
+  "images": [
+   "/demo/DEMO-044.jpg"
+  ]
+ },
+ {
+  "sku": "DEMO-045",
+  "name": "Sample Baby Toys 1",
+  "brand": "Sample Brand A",
+  "category": "Infant & Preschool",
+  "subCategory": "Baby Toys",
+  "emoji": "🪇",
+  "price": 299,
+  "mrp": 388,
+  "stock": 10,
+  "min": 2,
+  "max": 5,
+  "description": "Sample product. Replace the name, price, photos and stock before selling.",
+  "images": [
+   "/demo/DEMO-045.jpg"
+  ]
+ },
+ {
+  "sku": "DEMO-046",
+  "name": "Sample Baby Toys 2",
+  "brand": "Sample Brand B",
+  "category": "Infant & Preschool",
+  "subCategory": "Baby Toys",
+  "emoji": "🐥",
+  "price": 649,
+  "mrp": 973,
+  "stock": 10,
+  "min": 5,
+  "max": 8,
+  "description": "Sample product. Replace the name, price, photos and stock before selling.",
+  "images": [
+   "/demo/DEMO-046.jpg"
+  ]
+ },
+ {
+  "sku": "DEMO-047",
+  "name": "Sample Baby Toys 3",
+  "brand": "Sample Brand A",
+  "category": "Infant & Preschool",
+  "subCategory": "Baby Toys",
+  "emoji": "🔤",
+  "price": 999,
+  "mrp": 1698,
+  "stock": 10,
+  "min": 8,
+  "max": 14,
+  "description": "Sample product. Replace the name, price, photos and stock before selling.",
+  "images": [
+   "/demo/DEMO-047.jpg"
+  ]
+ },
+ {
+  "sku": "DEMO-048",
+  "name": "Sample Baby Toys 4",
+  "brand": "Sample Brand B",
+  "category": "Infant & Preschool",
+  "subCategory": "Baby Toys",
+  "emoji": "🦆",
+  "price": 1499,
+  "mrp": 2998,
+  "stock": 10,
+  "min": 0,
+  "max": 2,
+  "description": "Sample product. Replace the name, price, photos and stock before selling.",
+  "images": [
+   "/demo/DEMO-048.jpg"
+  ]
+ },
+ {
+  "sku": "DEMO-049",
+  "name": "Sample Baby Gear & Utility 1",
+  "brand": "Sample Brand A",
+  "category": "Infant & Preschool",
+  "subCategory": "Baby Gear & Utility",
+  "emoji": "🛒",
+  "price": 299,
+  "mrp": 388,
+  "stock": 10,
+  "min": 2,
+  "max": 5,
+  "description": "Sample product. Replace the name, price, photos and stock before selling.",
+  "images": [
+   "/demo/DEMO-049.jpg"
+  ]
+ },
+ {
+  "sku": "DEMO-050",
+  "name": "Sample Baby Gear & Utility 2",
+  "brand": "Sample Brand B",
+  "category": "Infant & Preschool",
+  "subCategory": "Baby Gear & Utility",
+  "emoji": "🎒",
+  "price": 649,
+  "mrp": 973,
+  "stock": 10,
+  "min": 5,
+  "max": 8,
+  "description": "Sample product. Replace the name, price, photos and stock before selling.",
+  "images": [
+   "/demo/DEMO-050.jpg"
+  ]
+ },
+ {
+  "sku": "DEMO-051",
+  "name": "Sample Baby Gear & Utility 3",
+  "brand": "Sample Brand A",
+  "category": "Infant & Preschool",
+  "subCategory": "Baby Gear & Utility",
+  "emoji": "🪑",
+  "price": 999,
+  "mrp": 1698,
+  "stock": 10,
+  "min": 8,
+  "max": 14,
+  "description": "Sample product. Replace the name, price, photos and stock before selling.",
+  "images": [
+   "/demo/DEMO-051.jpg"
+  ]
+ },
+ {
+  "sku": "DEMO-052",
+  "name": "Sample Baby Gear & Utility 4",
+  "brand": "Sample Brand B",
+  "category": "Infant & Preschool",
+  "subCategory": "Baby Gear & Utility",
+  "emoji": "🛏️",
+  "price": 1499,
+  "mrp": 2998,
+  "stock": 10,
+  "min": 0,
+  "max": 2,
+  "description": "Sample product. Replace the name, price, photos and stock before selling.",
+  "images": [
+   "/demo/DEMO-052.jpg"
+  ]
+ },
+ {
+  "sku": "DEMO-053",
+  "name": "Sample Baby Personal Care 1",
+  "brand": "Sample Brand A",
+  "category": "Infant & Preschool",
+  "subCategory": "Baby Personal Care",
+  "emoji": "🍼",
+  "price": 299,
+  "mrp": 388,
+  "stock": 10,
+  "min": 2,
+  "max": 5,
+  "description": "Sample product. Replace the name, price, photos and stock before selling.",
+  "images": [
+   "/demo/DEMO-053.jpg"
+  ]
+ },
+ {
+  "sku": "DEMO-054",
+  "name": "Sample Baby Personal Care 2",
+  "brand": "Sample Brand B",
+  "category": "Infant & Preschool",
+  "subCategory": "Baby Personal Care",
+  "emoji": "🛁",
+  "price": 649,
+  "mrp": 973,
+  "stock": 10,
+  "min": 5,
+  "max": 8,
+  "description": "Sample product. Replace the name, price, photos and stock before selling.",
+  "images": [
+   "/demo/DEMO-054.jpg"
+  ]
+ },
+ {
+  "sku": "DEMO-055",
+  "name": "Sample Baby Personal Care 3",
+  "brand": "Sample Brand A",
+  "category": "Infant & Preschool",
+  "subCategory": "Baby Personal Care",
+  "emoji": "🧴",
+  "price": 999,
+  "mrp": 1698,
+  "stock": 10,
+  "min": 8,
+  "max": 14,
+  "description": "Sample product. Replace the name, price, photos and stock before selling.",
+  "images": [
+   "/demo/DEMO-055.jpg"
+  ]
+ },
+ {
+  "sku": "DEMO-056",
+  "name": "Sample Baby Personal Care 4",
+  "brand": "Sample Brand B",
+  "category": "Infant & Preschool",
+  "subCategory": "Baby Personal Care",
+  "emoji": "🪥",
+  "price": 1499,
+  "mrp": 2998,
+  "stock": 10,
+  "min": 0,
+  "max": 2,
+  "description": "Sample product. Replace the name, price, photos and stock before selling.",
+  "images": [
+   "/demo/DEMO-056.jpg"
+  ]
+ },
+ {
+  "sku": "DEMO-057",
+  "name": "Sample Music 1",
+  "brand": "Sample Brand A",
+  "category": "Lifestyle",
+  "subCategory": "Music",
+  "emoji": "🎹",
+  "price": 299,
+  "mrp": 388,
+  "stock": 10,
+  "min": 5,
+  "max": 8,
+  "description": "Sample product. Replace the name, price, photos and stock before selling.",
+  "images": [
+   "/demo/DEMO-057.jpg"
+  ]
+ },
+ {
+  "sku": "DEMO-058",
+  "name": "Sample Music 2",
+  "brand": "Sample Brand B",
+  "category": "Lifestyle",
+  "subCategory": "Music",
+  "emoji": "🥁",
+  "price": 649,
+  "mrp": 973,
+  "stock": 10,
+  "min": 8,
+  "max": 14,
+  "description": "Sample product. Replace the name, price, photos and stock before selling.",
+  "images": [
+   "/demo/DEMO-058.jpg"
+  ]
+ },
+ {
+  "sku": "DEMO-059",
+  "name": "Sample Music 3",
+  "brand": "Sample Brand A",
+  "category": "Lifestyle",
+  "subCategory": "Music",
+  "emoji": "🎸",
+  "price": 999,
+  "mrp": 1698,
+  "stock": 10,
+  "min": 0,
+  "max": 2,
+  "description": "Sample product. Replace the name, price, photos and stock before selling.",
+  "images": [
+   "/demo/DEMO-059.jpg"
+  ]
+ },
+ {
+  "sku": "DEMO-060",
+  "name": "Sample Music 4",
+  "brand": "Sample Brand B",
+  "category": "Lifestyle",
+  "subCategory": "Music",
+  "emoji": "🎺",
+  "price": 1499,
+  "mrp": 2998,
+  "stock": 10,
+  "min": 2,
+  "max": 5,
+  "description": "Sample product. Replace the name, price, photos and stock before selling.",
+  "images": [
+   "/demo/DEMO-060.jpg"
+  ]
+ },
+ {
+  "sku": "DEMO-061",
+  "name": "Sample Bubble Play 1",
+  "brand": "Sample Brand A",
+  "category": "Lifestyle",
+  "subCategory": "Bubble Play",
+  "emoji": "🫧",
+  "price": 299,
+  "mrp": 388,
+  "stock": 10,
+  "min": 5,
+  "max": 8,
+  "description": "Sample product. Replace the name, price, photos and stock before selling.",
+  "images": [
+   "/demo/DEMO-061.jpg"
+  ]
+ },
+ {
+  "sku": "DEMO-062",
+  "name": "Sample Bubble Play 2",
+  "brand": "Sample Brand B",
+  "category": "Lifestyle",
+  "subCategory": "Bubble Play",
+  "emoji": "🐳",
+  "price": 649,
+  "mrp": 973,
+  "stock": 10,
+  "min": 8,
+  "max": 14,
+  "description": "Sample product. Replace the name, price, photos and stock before selling.",
+  "images": [
+   "/demo/DEMO-062.jpg"
+  ]
+ },
+ {
+  "sku": "DEMO-063",
+  "name": "Sample Bubble Play 3",
+  "brand": "Sample Brand A",
+  "category": "Lifestyle",
+  "subCategory": "Bubble Play",
+  "emoji": "🐠",
+  "price": 999,
+  "mrp": 1698,
+  "stock": 10,
+  "min": 0,
+  "max": 2,
+  "description": "Sample product. Replace the name, price, photos and stock before selling.",
+  "images": [
+   "/demo/DEMO-063.jpg"
+  ]
+ },
+ {
+  "sku": "DEMO-064",
+  "name": "Sample Bubble Play 4",
+  "brand": "Sample Brand B",
+  "category": "Lifestyle",
+  "subCategory": "Bubble Play",
+  "emoji": "🌈",
+  "price": 1499,
+  "mrp": 2998,
+  "stock": 10,
+  "min": 2,
+  "max": 5,
+  "description": "Sample product. Replace the name, price, photos and stock before selling.",
+  "images": [
+   "/demo/DEMO-064.jpg"
+  ]
+ },
+ {
+  "sku": "DEMO-065",
+  "name": "Sample Novelty Toys 1",
+  "brand": "Sample Brand A",
+  "category": "Lifestyle",
+  "subCategory": "Novelty Toys",
+  "emoji": "🪀",
+  "price": 299,
+  "mrp": 388,
+  "stock": 10,
+  "min": 5,
+  "max": 8,
+  "description": "Sample product. Replace the name, price, photos and stock before selling.",
+  "images": [
+   "/demo/DEMO-065.jpg"
+  ]
+ },
+ {
+  "sku": "DEMO-066",
+  "name": "Sample Novelty Toys 2",
+  "brand": "Sample Brand B",
+  "category": "Lifestyle",
+  "subCategory": "Novelty Toys",
+  "emoji": "🪄",
+  "price": 649,
+  "mrp": 973,
+  "stock": 10,
+  "min": 8,
+  "max": 14,
+  "description": "Sample product. Replace the name, price, photos and stock before selling.",
+  "images": [
+   "/demo/DEMO-066.jpg"
+  ]
+ },
+ {
+  "sku": "DEMO-067",
+  "name": "Sample Novelty Toys 3",
+  "brand": "Sample Brand A",
+  "category": "Lifestyle",
+  "subCategory": "Novelty Toys",
+  "emoji": "🎈",
+  "price": 999,
+  "mrp": 1698,
+  "stock": 10,
+  "min": 0,
+  "max": 2,
+  "description": "Sample product. Replace the name, price, photos and stock before selling.",
+  "images": [
+   "/demo/DEMO-067.jpg"
+  ]
+ },
+ {
+  "sku": "DEMO-068",
+  "name": "Sample Novelty Toys 4",
+  "brand": "Sample Brand B",
+  "category": "Lifestyle",
+  "subCategory": "Novelty Toys",
+  "emoji": "🛸",
+  "price": 1499,
+  "mrp": 2998,
+  "stock": 10,
+  "min": 2,
+  "max": 5,
+  "description": "Sample product. Replace the name, price, photos and stock before selling.",
+  "images": [
+   "/demo/DEMO-068.jpg"
+  ]
+ },
+ {
+  "sku": "DEMO-069",
+  "name": "Sample Stuffed Animals & Figures 1",
+  "brand": "Sample Brand A",
+  "category": "Soft Toys",
+  "subCategory": "Stuffed Animals & Figures",
+  "emoji": "🧸",
+  "price": 299,
+  "mrp": 388,
+  "stock": 10,
+  "min": 8,
+  "max": 14,
+  "description": "Sample product. Replace the name, price, photos and stock before selling.",
+  "images": [
+   "/demo/DEMO-069.jpg"
+  ]
+ },
+ {
+  "sku": "DEMO-070",
+  "name": "Sample Stuffed Animals & Figures 2",
+  "brand": "Sample Brand B",
+  "category": "Soft Toys",
+  "subCategory": "Stuffed Animals & Figures",
+  "emoji": "🐰",
+  "price": 649,
+  "mrp": 973,
+  "stock": 10,
+  "min": 0,
+  "max": 2,
+  "description": "Sample product. Replace the name, price, photos and stock before selling.",
+  "images": [
+   "/demo/DEMO-070.jpg"
+  ]
+ },
+ {
+  "sku": "DEMO-071",
+  "name": "Sample Stuffed Animals & Figures 3",
+  "brand": "Sample Brand A",
+  "category": "Soft Toys",
+  "subCategory": "Stuffed Animals & Figures",
+  "emoji": "🐶",
+  "price": 999,
+  "mrp": 1698,
+  "stock": 10,
+  "min": 2,
+  "max": 5,
+  "description": "Sample product. Replace the name, price, photos and stock before selling.",
+  "images": [
+   "/demo/DEMO-071.jpg"
+  ]
+ },
+ {
+  "sku": "DEMO-072",
+  "name": "Sample Stuffed Animals & Figures 4",
+  "brand": "Sample Brand B",
+  "category": "Soft Toys",
+  "subCategory": "Stuffed Animals & Figures",
+  "emoji": "🦄",
+  "price": 1499,
+  "mrp": 2998,
+  "stock": 10,
+  "min": 5,
+  "max": 8,
+  "description": "Sample product. Replace the name, price, photos and stock before selling.",
+  "images": [
+   "/demo/DEMO-072.jpg"
+  ]
+ },
+ {
+  "sku": "DEMO-073",
+  "name": "Sample Pillows & Accessories 1",
+  "brand": "Sample Brand A",
+  "category": "Soft Toys",
+  "subCategory": "Pillows & Accessories",
+  "emoji": "🛏️",
+  "price": 299,
+  "mrp": 388,
+  "stock": 10,
+  "min": 8,
+  "max": 14,
+  "description": "Sample product. Replace the name, price, photos and stock before selling.",
+  "images": [
+   "/demo/DEMO-073.jpg"
+  ]
+ },
+ {
+  "sku": "DEMO-074",
+  "name": "Sample Pillows & Accessories 2",
+  "brand": "Sample Brand B",
+  "category": "Soft Toys",
+  "subCategory": "Pillows & Accessories",
+  "emoji": "🐼",
+  "price": 649,
+  "mrp": 973,
+  "stock": 10,
+  "min": 0,
+  "max": 2,
+  "description": "Sample product. Replace the name, price, photos and stock before selling.",
+  "images": [
+   "/demo/DEMO-074.jpg"
+  ]
+ },
+ {
+  "sku": "DEMO-075",
+  "name": "Sample Pillows & Accessories 3",
+  "brand": "Sample Brand A",
+  "category": "Soft Toys",
+  "subCategory": "Pillows & Accessories",
+  "emoji": "🌙",
+  "price": 999,
+  "mrp": 1698,
+  "stock": 10,
+  "min": 2,
+  "max": 5,
+  "description": "Sample product. Replace the name, price, photos and stock before selling.",
+  "images": [
+   "/demo/DEMO-075.jpg"
+  ]
+ },
+ {
+  "sku": "DEMO-076",
+  "name": "Sample Pillows & Accessories 4",
+  "brand": "Sample Brand B",
+  "category": "Soft Toys",
+  "subCategory": "Pillows & Accessories",
+  "emoji": "⭐",
+  "price": 1499,
+  "mrp": 2998,
+  "stock": 10,
+  "min": 5,
+  "max": 8,
+  "description": "Sample product. Replace the name, price, photos and stock before selling.",
+  "images": [
+   "/demo/DEMO-076.jpg"
+  ]
+ },
+ {
+  "sku": "DEMO-077",
+  "name": "Sample Blasters & Accessories 1",
+  "brand": "Sample Brand A",
+  "category": "Sports & Outdoor",
+  "subCategory": "Blasters & Accessories",
+  "emoji": "🔫",
+  "price": 299,
+  "mrp": 388,
+  "stock": 10,
+  "min": 0,
+  "max": 2,
+  "description": "Sample product. Replace the name, price, photos and stock before selling.",
+  "images": [
+   "/demo/DEMO-077.jpg"
+  ]
+ },
+ {
+  "sku": "DEMO-078",
+  "name": "Sample Blasters & Accessories 2",
+  "brand": "Sample Brand B",
+  "category": "Sports & Outdoor",
+  "subCategory": "Blasters & Accessories",
+  "emoji": "🎯",
+  "price": 649,
+  "mrp": 973,
+  "stock": 10,
+  "min": 2,
+  "max": 5,
+  "description": "Sample product. Replace the name, price, photos and stock before selling.",
+  "images": [
+   "/demo/DEMO-078.jpg"
+  ]
+ },
+ {
+  "sku": "DEMO-079",
+  "name": "Sample Blasters & Accessories 3",
+  "brand": "Sample Brand A",
+  "category": "Sports & Outdoor",
+  "subCategory": "Blasters & Accessories",
+  "emoji": "💦",
+  "price": 999,
+  "mrp": 1698,
+  "stock": 10,
+  "min": 5,
+  "max": 8,
+  "description": "Sample product. Replace the name, price, photos and stock before selling.",
+  "images": [
+   "/demo/DEMO-079.jpg"
+  ]
+ },
+ {
+  "sku": "DEMO-080",
+  "name": "Sample Blasters & Accessories 4",
+  "brand": "Sample Brand B",
+  "category": "Sports & Outdoor",
+  "subCategory": "Blasters & Accessories",
+  "emoji": "🏹",
+  "price": 1499,
+  "mrp": 2998,
+  "stock": 10,
+  "min": 8,
+  "max": 14,
+  "description": "Sample product. Replace the name, price, photos and stock before selling.",
+  "images": [
+   "/demo/DEMO-080.jpg"
+  ]
+ },
+ {
+  "sku": "DEMO-081",
+  "name": "Sample Outdoor Sports 1",
+  "brand": "Sample Brand A",
+  "category": "Sports & Outdoor",
+  "subCategory": "Outdoor Sports",
+  "emoji": "⚽",
+  "price": 299,
+  "mrp": 388,
+  "stock": 10,
+  "min": 0,
+  "max": 2,
+  "description": "Sample product. Replace the name, price, photos and stock before selling.",
+  "images": [
+   "/demo/DEMO-081.jpg"
+  ]
+ },
+ {
+  "sku": "DEMO-082",
+  "name": "Sample Outdoor Sports 2",
+  "brand": "Sample Brand B",
+  "category": "Sports & Outdoor",
+  "subCategory": "Outdoor Sports",
+  "emoji": "🏏",
+  "price": 649,
+  "mrp": 973,
+  "stock": 10,
+  "min": 2,
+  "max": 5,
+  "description": "Sample product. Replace the name, price, photos and stock before selling.",
+  "images": [
+   "/demo/DEMO-082.jpg"
+  ]
+ },
+ {
+  "sku": "DEMO-083",
+  "name": "Sample Outdoor Sports 3",
+  "brand": "Sample Brand A",
+  "category": "Sports & Outdoor",
+  "subCategory": "Outdoor Sports",
+  "emoji": "🏸",
+  "price": 999,
+  "mrp": 1698,
+  "stock": 10,
+  "min": 5,
+  "max": 8,
+  "description": "Sample product. Replace the name, price, photos and stock before selling.",
+  "images": [
+   "/demo/DEMO-083.jpg"
+  ]
+ },
+ {
+  "sku": "DEMO-084",
+  "name": "Sample Outdoor Sports 4",
+  "brand": "Sample Brand B",
+  "category": "Sports & Outdoor",
+  "subCategory": "Outdoor Sports",
+  "emoji": "🪁",
+  "price": 1499,
+  "mrp": 2998,
+  "stock": 10,
+  "min": 8,
+  "max": 14,
+  "description": "Sample product. Replace the name, price, photos and stock before selling.",
+  "images": [
+   "/demo/DEMO-084.jpg"
+  ]
+ },
+ {
+  "sku": "DEMO-085",
+  "name": "Sample Indoor Sports 1",
+  "brand": "Sample Brand A",
+  "category": "Sports & Outdoor",
+  "subCategory": "Indoor Sports",
+  "emoji": "🎳",
+  "price": 299,
+  "mrp": 388,
+  "stock": 10,
+  "min": 0,
+  "max": 2,
+  "description": "Sample product. Replace the name, price, photos and stock before selling.",
+  "images": [
+   "/demo/DEMO-085.jpg"
+  ]
+ },
+ {
+  "sku": "DEMO-086",
+  "name": "Sample Indoor Sports 2",
+  "brand": "Sample Brand B",
+  "category": "Sports & Outdoor",
+  "subCategory": "Indoor Sports",
+  "emoji": "🏓",
+  "price": 649,
+  "mrp": 973,
+  "stock": 10,
+  "min": 2,
+  "max": 5,
+  "description": "Sample product. Replace the name, price, photos and stock before selling.",
+  "images": [
+   "/demo/DEMO-086.jpg"
+  ]
+ },
+ {
+  "sku": "DEMO-087",
+  "name": "Sample Indoor Sports 3",
+  "brand": "Sample Brand A",
+  "category": "Sports & Outdoor",
+  "subCategory": "Indoor Sports",
+  "emoji": "🏀",
+  "price": 999,
+  "mrp": 1698,
+  "stock": 10,
+  "min": 5,
+  "max": 8,
+  "description": "Sample product. Replace the name, price, photos and stock before selling.",
+  "images": [
+   "/demo/DEMO-087.jpg"
+  ]
+ },
+ {
+  "sku": "DEMO-088",
+  "name": "Sample Indoor Sports 4",
+  "brand": "Sample Brand B",
+  "category": "Sports & Outdoor",
+  "subCategory": "Indoor Sports",
+  "emoji": "🎯",
+  "price": 1499,
+  "mrp": 2998,
+  "stock": 10,
+  "min": 8,
+  "max": 14,
+  "description": "Sample product. Replace the name, price, photos and stock before selling.",
+  "images": [
+   "/demo/DEMO-088.jpg"
+  ]
+ },
+ {
+  "sku": "DEMO-089",
+  "name": "Sample Ride-Ons 1",
+  "brand": "Sample Brand A",
+  "category": "Ride-Ons & Cycles",
+  "subCategory": "Ride-Ons",
+  "emoji": "🚙",
+  "price": 299,
+  "mrp": 388,
+  "stock": 10,
+  "min": 2,
+  "max": 5,
+  "description": "Sample product. Replace the name, price, photos and stock before selling.",
+  "images": [
+   "/demo/DEMO-089.jpg"
+  ]
+ },
+ {
+  "sku": "DEMO-090",
+  "name": "Sample Ride-Ons 2",
+  "brand": "Sample Brand B",
+  "category": "Ride-Ons & Cycles",
+  "subCategory": "Ride-Ons",
+  "emoji": "🏎️",
+  "price": 649,
+  "mrp": 973,
+  "stock": 10,
+  "min": 5,
+  "max": 8,
+  "description": "Sample product. Replace the name, price, photos and stock before selling.",
+  "images": [
+   "/demo/DEMO-090.jpg"
+  ]
+ },
+ {
+  "sku": "DEMO-091",
+  "name": "Sample Ride-Ons 3",
+  "brand": "Sample Brand A",
+  "category": "Ride-Ons & Cycles",
+  "subCategory": "Ride-Ons",
+  "emoji": "🚜",
+  "price": 999,
+  "mrp": 1698,
+  "stock": 10,
+  "min": 8,
+  "max": 14,
+  "description": "Sample product. Replace the name, price, photos and stock before selling.",
+  "images": [
+   "/demo/DEMO-091.jpg"
+  ]
+ },
+ {
+  "sku": "DEMO-092",
+  "name": "Sample Ride-Ons 4",
+  "brand": "Sample Brand B",
+  "category": "Ride-Ons & Cycles",
+  "subCategory": "Ride-Ons",
+  "emoji": "🚂",
+  "price": 1499,
+  "mrp": 2998,
+  "stock": 10,
+  "min": 0,
+  "max": 2,
+  "description": "Sample product. Replace the name, price, photos and stock before selling.",
+  "images": [
+   "/demo/DEMO-092.jpg"
+  ]
+ },
+ {
+  "sku": "DEMO-093",
+  "name": "Sample Scooters 1",
+  "brand": "Sample Brand A",
+  "category": "Ride-Ons & Cycles",
+  "subCategory": "Scooters",
+  "emoji": "🛴",
+  "price": 299,
+  "mrp": 388,
+  "stock": 10,
+  "min": 2,
+  "max": 5,
+  "description": "Sample product. Replace the name, price, photos and stock before selling.",
+  "images": [
+   "/demo/DEMO-093.jpg"
+  ]
+ },
+ {
+  "sku": "DEMO-094",
+  "name": "Sample Scooters 2",
+  "brand": "Sample Brand B",
+  "category": "Ride-Ons & Cycles",
+  "subCategory": "Scooters",
+  "emoji": "🛵",
+  "price": 649,
+  "mrp": 973,
+  "stock": 10,
+  "min": 5,
+  "max": 8,
+  "description": "Sample product. Replace the name, price, photos and stock before selling.",
+  "images": [
+   "/demo/DEMO-094.jpg"
+  ]
+ },
+ {
+  "sku": "DEMO-095",
+  "name": "Sample Scooters 3",
+  "brand": "Sample Brand A",
+  "category": "Ride-Ons & Cycles",
+  "subCategory": "Scooters",
+  "emoji": "🛹",
+  "price": 999,
+  "mrp": 1698,
+  "stock": 10,
+  "min": 8,
+  "max": 14,
+  "description": "Sample product. Replace the name, price, photos and stock before selling.",
+  "images": [
+   "/demo/DEMO-095.jpg"
+  ]
+ },
+ {
+  "sku": "DEMO-096",
+  "name": "Sample Scooters 4",
+  "brand": "Sample Brand B",
+  "category": "Ride-Ons & Cycles",
+  "subCategory": "Scooters",
+  "emoji": "🛼",
+  "price": 1499,
+  "mrp": 2998,
+  "stock": 10,
+  "min": 0,
+  "max": 2,
+  "description": "Sample product. Replace the name, price, photos and stock before selling.",
+  "images": [
+   "/demo/DEMO-096.jpg"
+  ]
+ },
+ {
+  "sku": "DEMO-097",
+  "name": "Sample Cycles & Tricycles 1",
+  "brand": "Sample Brand A",
+  "category": "Ride-Ons & Cycles",
+  "subCategory": "Cycles & Tricycles",
+  "emoji": "🚲",
+  "price": 299,
+  "mrp": 388,
+  "stock": 10,
+  "min": 2,
+  "max": 5,
+  "description": "Sample product. Replace the name, price, photos and stock before selling.",
+  "images": [
+   "/demo/DEMO-097.jpg"
+  ]
+ },
+ {
+  "sku": "DEMO-098",
+  "name": "Sample Cycles & Tricycles 2",
+  "brand": "Sample Brand B",
+  "category": "Ride-Ons & Cycles",
+  "subCategory": "Cycles & Tricycles",
+  "emoji": "🚴",
+  "price": 649,
+  "mrp": 973,
+  "stock": 10,
+  "min": 5,
+  "max": 8,
+  "description": "Sample product. Replace the name, price, photos and stock before selling.",
+  "images": [
+   "/demo/DEMO-098.jpg"
+  ]
+ },
+ {
+  "sku": "DEMO-099",
+  "name": "Sample Cycles & Tricycles 3",
+  "brand": "Sample Brand A",
+  "category": "Ride-Ons & Cycles",
+  "subCategory": "Cycles & Tricycles",
+  "emoji": "🚵",
+  "price": 999,
+  "mrp": 1698,
+  "stock": 10,
+  "min": 8,
+  "max": 14,
+  "description": "Sample product. Replace the name, price, photos and stock before selling.",
+  "images": [
+   "/demo/DEMO-099.jpg"
+  ]
+ },
+ {
+  "sku": "DEMO-100",
+  "name": "Sample Cycles & Tricycles 4",
+  "brand": "Sample Brand B",
+  "category": "Ride-Ons & Cycles",
+  "subCategory": "Cycles & Tricycles",
+  "emoji": "🛞",
+  "price": 1499,
+  "mrp": 2998,
+  "stock": 10,
+  "min": 0,
+  "max": 2,
+  "description": "Sample product. Replace the name, price, photos and stock before selling.",
+  "images": [
+   "/demo/DEMO-100.jpg"
+  ]
+ }
+]

@@ -1,0 +1,298 @@
+[
+ {
+  "name": "Soft stacking cups",
+  "emoji": "🪀",
+  "min": 0,
+  "max": 2,
+  "price": 499,
+  "color": "#ffc933",
+  "trending": false,
+  "category": "Infant & Preschool",
+  "description": "Bright, soft cups that stack, nest and splash. Perfect for little hands learning to grab, build and knock down.",
+  "features": [
+   "Soft, easy-to-grip shape",
+   "Builds hand-eye coordination",
+   "Nests for easy storage"
+  ],
+  "images": [
+   "https://images.pexels.com/photos/3771690/pexels-photo-3771690.jpeg?auto=compress&cs=tinysrgb&w=900",
+   "https://images.pexels.com/photos/31136997/pexels-photo-31136997.jpeg?auto=compress&cs=tinysrgb&w=900",
+   "https://images.pexels.com/photos/7946811/pexels-photo-7946811.jpeg?auto=compress&cs=tinysrgb&w=900",
+   "https://images.pexels.com/photos/4491666/pexels-photo-4491666.jpeg?auto=compress&cs=tinysrgb&w=900"
+  ],
+  "stock": 25,
+  "active": true,
+  "subCategory": "Baby Toys"
+ },
+ {
+  "name": "Cuddly animal friends",
+  "emoji": "🐰",
+  "min": 0,
+  "max": 3,
+  "price": 799,
+  "color": "#ffd6e0",
+  "trending": false,
+  "category": "Soft Toys",
+  "description": "A snuggly set of animal friends for bedtime stories and pretend play. Easy to hold and easy to carry along.",
+  "features": [
+   "Soft and cuddly",
+   "Great for pretend play",
+   "Easy to carry"
+  ],
+  "images": [
+   "https://images.pexels.com/photos/12788605/pexels-photo-12788605.jpeg?auto=compress&cs=tinysrgb&w=900",
+   "https://images.pexels.com/photos/7946811/pexels-photo-7946811.jpeg?auto=compress&cs=tinysrgb&w=900",
+   "https://images.pexels.com/photos/31136997/pexels-photo-31136997.jpeg?auto=compress&cs=tinysrgb&w=900",
+   "https://images.pexels.com/photos/4491666/pexels-photo-4491666.jpeg?auto=compress&cs=tinysrgb&w=900"
+  ],
+  "stock": 25,
+  "active": true,
+  "subCategory": "Stuffed Animals & Figures"
+ },
+ {
+  "name": "Baby sensory play toy",
+  "emoji": "🧸",
+  "min": 0,
+  "max": 2,
+  "price": 649,
+  "color": "#a9c4ff",
+  "trending": false,
+  "category": "Infant & Preschool",
+  "description": "A colorful sensory toy that invites babies to look, grab and shake, helping little senses grow.",
+  "features": [
+   "Bright colors catch attention",
+   "Easy-grip shape for small hands",
+   "Supports sensory play"
+  ],
+  "images": [
+   "https://images.pexels.com/photos/31136997/pexels-photo-31136997.jpeg?auto=compress&cs=tinysrgb&w=900",
+   "https://images.pexels.com/photos/7946811/pexels-photo-7946811.jpeg?auto=compress&cs=tinysrgb&w=900",
+   "https://images.pexels.com/photos/4491666/pexels-photo-4491666.jpeg?auto=compress&cs=tinysrgb&w=900",
+   "https://images.pexels.com/photos/3771690/pexels-photo-3771690.jpeg?auto=compress&cs=tinysrgb&w=900"
+  ],
+  "stock": 25,
+  "active": true,
+  "subCategory": "Baby Toys"
+ },
+ {
+  "name": "Classic wooden blocks",
+  "emoji": "🧱",
+  "min": 1,
+  "max": 5,
+  "price": 1199,
+  "color": "#3ed6a0",
+  "trending": true,
+  "category": "Construction & Building",
+  "description": "Timeless blocks for building towers, bridges and whole towns. Simple play that grows with your child.",
+  "features": [
+   "Smooth, child-friendly design",
+   "Boosts creativity and balance",
+   "Fun for solo or shared play"
+  ],
+  "images": [
+   "https://images.pexels.com/photos/3661452/pexels-photo-3661452.jpeg?auto=compress&cs=tinysrgb&w=900",
+   "https://images.pexels.com/photos/27738500/pexels-photo-27738500.jpeg?auto=compress&cs=tinysrgb&w=900",
+   "https://images.pexels.com/photos/6693316/pexels-photo-6693316.jpeg?auto=compress&cs=tinysrgb&w=900",
+   "https://images.pexels.com/photos/19916770/pexels-photo-19916770.jpeg?auto=compress&cs=tinysrgb&w=900"
+  ],
+  "stock": 25,
+  "active": true,
+  "subCategory": "Building"
+ },
+ {
+  "name": "Giant building blocks",
+  "emoji": "🏗️",
+  "min": 3,
+  "max": 6,
+  "price": 1499,
+  "color": "#ff5a3c",
+  "trending": true,
+  "category": "Construction & Building",
+  "description": "Big, chunky blocks that let kids build walls, forts and tunnels together.",
+  "features": [
+   "Large pieces, easy to handle",
+   "Great for group play",
+   "Encourages teamwork and planning"
+  ],
+  "images": [
+   "https://images.pexels.com/photos/32325653/pexels-photo-32325653.jpeg?auto=compress&cs=tinysrgb&w=900",
+   "https://images.pexels.com/photos/3661452/pexels-photo-3661452.jpeg?auto=compress&cs=tinysrgb&w=900",
+   "https://images.pexels.com/photos/27738500/pexels-photo-27738500.jpeg?auto=compress&cs=tinysrgb&w=900",
+   "https://images.pexels.com/photos/6129884/pexels-photo-6129884.jpeg?auto=compress&cs=tinysrgb&w=900"
+  ],
+  "stock": 25,
+  "active": true,
+  "subCategory": "Building"
+ },
+ {
+  "name": "Toy truck adventure set",
+  "emoji": "🚚",
+  "min": 3,
+  "max": 7,
+  "price": 1299,
+  "color": "#ffc933",
+  "trending": true,
+  "category": "Action Toys & Vehicles",
+  "description": "A colorful truck set for loading, hauling and racing across the living room floor.",
+  "features": [
+   "Bright, sturdy-looking vehicles",
+   "Inspires active imaginative play",
+   "Fun with friends or siblings"
+  ],
+  "images": [
+   "https://images.pexels.com/photos/32737887/pexels-photo-32737887.jpeg?auto=compress&cs=tinysrgb&w=900",
+   "https://images.pexels.com/photos/32737891/pexels-photo-32737891.jpeg?auto=compress&cs=tinysrgb&w=900",
+   "https://images.pexels.com/photos/27705103/pexels-photo-27705103.jpeg?auto=compress&cs=tinysrgb&w=900",
+   "https://images.pexels.com/photos/27661864/pexels-photo-27661864.jpeg?auto=compress&cs=tinysrgb&w=900",
+   "https://images.pexels.com/photos/27661855/pexels-photo-27661855.jpeg?auto=compress&cs=tinysrgb&w=900"
+  ],
+  "stock": 25,
+  "active": true,
+  "subCategory": "Vehicles & Tracksets"
+ },
+ {
+  "name": "Little doctor play set",
+  "emoji": "🩺",
+  "min": 3,
+  "max": 7,
+  "price": 899,
+  "color": "#a9c4ff",
+  "trending": true,
+  "category": "Dolls & Roleplay",
+  "description": "A pretend doctor and dentist set that helps kids explore caring roles while they play.",
+  "features": [
+   "Check-up style play pieces",
+   "Builds confidence and empathy",
+   "Great for role play together"
+  ],
+  "images": [
+   "https://images.pexels.com/photos/27705032/pexels-photo-27705032.jpeg?auto=compress&cs=tinysrgb&w=900",
+   "https://images.pexels.com/photos/27705026/pexels-photo-27705026.jpeg?auto=compress&cs=tinysrgb&w=900",
+   "https://images.pexels.com/photos/27705039/pexels-photo-27705039.jpeg?auto=compress&cs=tinysrgb&w=900"
+  ],
+  "stock": 25,
+  "active": true,
+  "subCategory": "Roleplay"
+ },
+ {
+  "name": "Mini chef kitchen set",
+  "emoji": "🍳",
+  "min": 3,
+  "max": 8,
+  "price": 1999,
+  "color": "#ffd6e0",
+  "trending": false,
+  "category": "Dolls & Roleplay",
+  "description": "A mini kitchen for cooking, serving and pretend dinner parties.",
+  "features": [
+   "Lots of pretend cooking fun",
+   "Develops sharing and talking skills",
+   "Sized for small chefs"
+  ],
+  "images": [
+   "https://images.pexels.com/photos/8363098/pexels-photo-8363098.jpeg?auto=compress&cs=tinysrgb&w=900",
+   "https://images.pexels.com/photos/31212334/pexels-photo-31212334.jpeg?auto=compress&cs=tinysrgb&w=900",
+   "https://images.pexels.com/photos/6693316/pexels-photo-6693316.jpeg?auto=compress&cs=tinysrgb&w=900"
+  ],
+  "stock": 25,
+  "active": true,
+  "subCategory": "Roleplay"
+ },
+ {
+  "name": "Tea party play set",
+  "emoji": "🫖",
+  "min": 3,
+  "max": 8,
+  "price": 699,
+  "color": "#ffd6e0",
+  "trending": false,
+  "category": "Dolls & Roleplay",
+  "description": "A pretty tea set for cozy tea parties with dolls, friends and family.",
+  "features": [
+   "Cups, pot and plates for tea time",
+   "Encourages manners and sharing",
+   "Easy to set up and tidy"
+  ],
+  "images": [
+   "https://images.pexels.com/photos/31212334/pexels-photo-31212334.jpeg?auto=compress&cs=tinysrgb&w=900",
+   "https://images.pexels.com/photos/8363098/pexels-photo-8363098.jpeg?auto=compress&cs=tinysrgb&w=900",
+   "https://images.pexels.com/photos/6693316/pexels-photo-6693316.jpeg?auto=compress&cs=tinysrgb&w=900"
+  ],
+  "stock": 25,
+  "active": true,
+  "subCategory": "Roleplay"
+ },
+ {
+  "name": "Colorful bead learning toy",
+  "emoji": "🧩",
+  "min": 3,
+  "max": 6,
+  "price": 599,
+  "color": "#3ed6a0",
+  "trending": false,
+  "category": "Games & Puzzles",
+  "description": "Colorful beads to slide, sort and count, turning early learning into play.",
+  "features": [
+   "Practises counting and colors",
+   "Improves finger skills",
+   "Easy for little hands to use"
+  ],
+  "images": [
+   "https://images.pexels.com/photos/8612968/pexels-photo-8612968.jpeg?auto=compress&cs=tinysrgb&w=900",
+   "https://images.pexels.com/photos/6693316/pexels-photo-6693316.jpeg?auto=compress&cs=tinysrgb&w=900",
+   "https://images.pexels.com/photos/4491666/pexels-photo-4491666.jpeg?auto=compress&cs=tinysrgb&w=900"
+  ],
+  "stock": 25,
+  "active": true,
+  "subCategory": "Puzzles"
+ },
+ {
+  "name": "Brick builders creative set",
+  "emoji": "🔧",
+  "min": 6,
+  "max": 10,
+  "price": 1599,
+  "color": "#ff5a3c",
+  "trending": false,
+  "category": "Construction & Building",
+  "description": "Interlocking bricks for building anything from cars to castles, with room for imagination.",
+  "features": [
+   "Snap-together bricks",
+   "Builds focus and problem solving",
+   "Hours of creative play"
+  ],
+  "images": [
+   "https://images.pexels.com/photos/19916770/pexels-photo-19916770.jpeg?auto=compress&cs=tinysrgb&w=900",
+   "https://images.pexels.com/photos/27738500/pexels-photo-27738500.jpeg?auto=compress&cs=tinysrgb&w=900",
+   "https://images.pexels.com/photos/6129884/pexels-photo-6129884.jpeg?auto=compress&cs=tinysrgb&w=900",
+   "https://images.pexels.com/photos/32325653/pexels-photo-32325653.jpeg?auto=compress&cs=tinysrgb&w=900"
+  ],
+  "stock": 25,
+  "active": true,
+  "subCategory": "Construction"
+ },
+ {
+  "name": "Tabletop catapult challenge",
+  "emoji": "🎯",
+  "min": 6,
+  "max": 12,
+  "price": 1099,
+  "color": "#4f46e5",
+  "trending": true,
+  "category": "Sports & Outdoor",
+  "description": "A fun tabletop game where players launch and aim, perfect for friendly sibling battles.",
+  "features": [
+   "Aim and launch challenge",
+   "Great for two players",
+   "Builds patience and accuracy"
+  ],
+  "images": [
+   "https://images.pexels.com/photos/19916129/pexels-photo-19916129.jpeg?auto=compress&cs=tinysrgb&w=900",
+   "https://images.pexels.com/photos/6693316/pexels-photo-6693316.jpeg?auto=compress&cs=tinysrgb&w=900",
+   "https://images.pexels.com/photos/27738500/pexels-photo-27738500.jpeg?auto=compress&cs=tinysrgb&w=900"
+  ],
+  "stock": 25,
+  "active": true,
+  "subCategory": "Indoor Sports"
+ }
+]
