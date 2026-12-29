@@ -1,5 +1,6 @@
 import { useEffect, useState } from "react";
 import { Link, useSearchParams } from "react-router-dom";
+import { api } from "../services/api.js";
 import { useStore } from "../context/store.jsx";
 import { AGES, BUDGETS, ageKey, budKey, hit, matchesAgeGroup } from "../utils/util.jsx";
 import PincodeBar from "../components/PincodeBar.jsx";
@@ -16,9 +17,13 @@ export default function Shop() {
   const [open, setOpen] = useState(false);
   const [sort, setSort] = useState("feat");
   const q = (sp.get("q") || "").trim();
-  const hot = sp.get("view") === "trending";
+  const view = sp.get("view");
+  const hot = view === "trending";
+  const [bestIds, setBestIds] = useState([]);
+  useEffect(() => { if (view === "best") api("/api/toys/bestsellers").then(setBestIds).catch(() => {}); }, [view]);
+  const newIds = view === "new" ? [...toys].sort((a, b) => b.id - a.id).slice(0, 24).map((t) => t.id) : null;
   const cats = sp.getAll("cat");
-  const base = toys.filter((t) => (!q || hit(t, q)) && (!hot || t.trending));
+  const base = toys.filter((t) => (!q || hit(t, q)) && (!hot || t.trending) && (view !== "best" || bestIds.includes(t.id)) && (!newIds || newIds.includes(t.id)));
   const inCats = cats.length ? base.filter((t) => cats.includes(t.category)) : base;
 
   const groups = [
@@ -39,6 +44,7 @@ export default function Shop() {
   let list = base.filter((t) => passes(t));
   const by = { lo: (a, b) => a.price - b.price, hi: (a, b) => b.price - a.price, new: (a, b) => b.id - a.id, off: (a, b) => offOf(b) - offOf(a) }[sort];
   if (by) list = [...list].sort(by);
+  else if (newIds) list = [...list].sort((a, b) => b.id - a.id);
 
   const toggle = (key, value) => {
     const p = new URLSearchParams(sp);
@@ -51,7 +57,7 @@ export default function Shop() {
   const clearAll = () => { const p = new URLSearchParams(sp); FILTER_KEYS.forEach((k) => p.delete(k)); setSp(p); };
   const chips = groups.flatMap(([key, , opts]) => opts.filter((o) => sp.getAll(key).includes(o[0])).map((o) => [key, o[0], o[1]]));
   const subs = sp.getAll("sub");
-  const title = q ? `Results for “${q}”` : subs.length === 1 ? subs[0] : cats.length === 1 ? cats[0] : hot ? "Trending toys" : "All toys";
+  const title = q ? `Results for “${q}”` : subs.length === 1 ? subs[0] : cats.length === 1 ? cats[0] : view === "best" ? "Best sellers" : view === "new" ? "New arrivals" : hot ? "Trending toys" : "All toys";
   const n = list.length, word = n === 1 ? "toy" : "toys";
 
   useEffect(() => {

@@ -19,4 +19,5 @@ public class Banner {
     public String startDate; // optional, yyyy-MM-dd: show from this day
     public String endDate;   // optional, yyyy-MM-dd: hide after this day
     public int position;
+    public String placement; // empty: top slider. A category name, or "Age: ...", shows it in that place instead
 }

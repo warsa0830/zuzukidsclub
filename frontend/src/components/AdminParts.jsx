@@ -44,6 +44,7 @@ export function ImageUploader({ name, defaultValue = [], onChange, title }) {
   return (
     <div className="wide img-uploader">
       <b className="field-title">{title || "Photos"} <small>(the first photo is the main one)</small></b>
+      <SizeNote w={1000} h={1000} url={urls[0]} what="Product photo" />
       <input type="hidden" name={name} value={urls.join("\n")} />
       <div className="img-grid">
         {urls.map((u, i) => (
@@ -497,6 +498,29 @@ export function ColorEditor({ name = "colors", defaultValue = [] }) {
         <button type="button" className="ghost-btn" onClick={() => setRows((r) => [...r, { id: colorSeq++, name: "", hex: "#e5252f", stock: 0, images: [] }])}>＋ Add a colour</button>
         {rows.length > 0 && <small>Total stock of all colours: <b>{total}</b> (the Stock box above is ignored while colours are listed)</small>}
       </div>
+    </div>
+  );
+}
+
+/** Headline above an upload: the size needed, and a check of the picture that is there now. */
+export function SizeNote({ w, h, url, what = "Photo" }) {
+  const [now, setNow] = useState(null);
+  useEffect(() => {
+    setNow(null);
+    if (!url) return;
+    const img = new Image();
+    let live = true;
+    img.onload = () => live && setNow([img.naturalWidth, img.naturalHeight]);
+    img.src = url;
+    return () => { live = false; };
+  }, [url]);
+  const shape = now && Math.abs(now[0] / now[1] - w / h) < 0.05;
+  const ok = shape && now[0] >= w * 0.9;
+  return (
+    <div className="wide size-note">
+      <b>{what}: required size {w} × {h} px</b>
+      <small>JPG, PNG or WebP, under 5 MB (500 KB or less loads faster).</small>
+      {now && <small className={ok ? "ok" : "bad"}>{ok ? "✓" : "⚠"} This picture is {now[0]} × {now[1]} px{ok ? "." : shape ? ": it is small and may look blurred." : ": the shape is different, so it may be cut or show empty sides."}</small>}
     </div>
   );
 }

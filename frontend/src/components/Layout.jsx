@@ -107,6 +107,14 @@ export default function Layout() {
             <Link to="/shop">By age <i>▾</i></Link>
             <div className="menu">{AGES.slice(1).map((g) => <Link key={ageKey(g)} to={`/shop?age=${ageKey(g)}`}>{g[0]}</Link>)}</div>
           </span>
+          <span className="dd">
+            <Link to="/shop?cat=Gifting">Gifting <i>▾</i></Link>
+            <div className="menu">
+              <Link to="/shop?cat=Gifting">All gifts</Link>
+              <Link to="/shop?cat=Gifting&sub=Return%20Gifts">Return gifts</Link>
+              <Link to="/shop?cat=Gifting&sub=Birthday%20Gifts">Birthday gifts</Link>
+            </div>
+          </span>
           <Link to="/shop?view=trending">Trending</Link>
           <NavLink to="/offers">Offers</NavLink>
           <NavLink to="/contact">Contact</NavLink>

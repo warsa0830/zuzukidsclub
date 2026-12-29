@@ -110,6 +110,7 @@ public class BannerController {
             bad("The link must be a page of this shop (for example shop.html) or start with https://");
         }
         b.linkUrl = link;
+        b.placement = in.placement == null || in.placement.isBlank() ? null : cut(in.placement, 60);
         b.mediaType = "VIDEO".equals(in.mediaType) ? "VIDEO" : "IMAGE";
         String url = in.mediaUrl == null ? "" : in.mediaUrl.trim();
         if (!(url.startsWith("/uploads/") || url.startsWith("/banners/") || url.startsWith("https://"))) bad("Upload a photo or video, or paste a link that starts with https://");

@@ -1,3 +1,4 @@
+import ToyCard from "../components/ToyCard.jsx";
 import { useEffect, useMemo, useRef, useState } from "react";
 import { Link, useLocation } from "react-router-dom";
 import { api } from "../services/api.js";
@@ -5,10 +6,14 @@ import { useStore } from "../context/store.jsx";
 import { fixLink, AGES, ageKey, matchesAgeGroup, maxOff } from "../utils/util.jsx";
 
 const px = (i, w = 1400) => `https://images.pexels.com/photos/${i}/pexels-photo-${i}.jpeg?auto=compress&cs=tinysrgb&w=${w}`;
-const DEFAULT_BANNERS = [["01-all-toys", "All toys", "/shop"], ["02-under-1000", "Toys under ₹1,000", "/shop?price=0-999"]]
+const DEFAULT_BANNERS = [["01-all-toys", "All toys", "/shop"], ["02-under-1000", "Toys under ₹1,000", "/shop?price=0-999"], ["13-gifting", "Gifts", "/shop?cat=Gifting"]]
   .map(([f, title, linkUrl]) => ({ title, linkUrl, mediaUrl: `/banners/${f}.jpg`, mobileUrl: `/banners/${f}-phone.jpg` }));
 const calm = () => window.matchMedia && window.matchMedia("(prefers-reduced-motion: reduce)").matches;
 const mHref = (c) => "/shop?cat=" + encodeURIComponent(c);
+
+function usePhotos(toys, tree) {
+  return [...new Set([...tree.map((c) => c.image), ...toys.map((t) => t.image)].filter((u) => u && !u.startsWith("/demo/")))];
+}
 
 /** Banner slider. Pictures and links come from Admin > Content > Banners; the whole picture is clickable. */
 function Banners() {
@@ -16,7 +21,8 @@ function Banners() {
   const [i, setI] = useState(0);
   const [paused, setPaused] = useState(false);
   useEffect(() => { api("/api/banners").then(setAdmin).catch(() => setAdmin([])); }, []);
-  const list = admin === null ? [] : admin.length ? admin : DEFAULT_BANNERS;
+  const top = (admin || []).filter((b) => !b.placement);
+  const list = admin === null ? [] : top.length ? top : DEFAULT_BANNERS;
   const n = list.length;
   useEffect(() => {
     if (n < 2 || paused || calm()) return;
@@ -61,34 +67,94 @@ function Tile({ t }) {
 }
 
 
-/** For each category that has toys: a clickable strip, then one tile per type. A tile opens the full list with filters. */
-function CategoryRows({ toys, tree }) {
-  return tree.map((c) => {
-    const L = toys.filter((t) => t.category === c.name);
-    if (!L.length) return null;
-    const pics = [c.image, ...L.map((t) => t.image)].filter(Boolean).slice(0, 2); // admin category photo first
-    const types = (c.children || []).map((s) => ({ name: s.name, L: L.filter((t) => t.subCategory === s.name) })).filter((x) => x.L.length);
-    return (
-      <section key={c.id} className="crow">
-        <Link to={mHref(c.name)} className="cstrip" aria-label={`Shop ${c.name}`}>
-          <div><h2>{c.name}</h2><p>{L.length} {L.length === 1 ? "toy" : "toys"}, from ₹{Math.min(...L.map((t) => t.price)).toLocaleString("en-IN")}</p><span>Shop now ›</span></div>
-          {pics.map((src) => <img key={src} src={src} alt="" loading="lazy" referrerPolicy="no-referrer" onError={(e) => e.currentTarget.remove()} />)}
-        </Link>
-        <div className="ttiles">
-          {!types.length && L.slice(0, 6).map((t) => <Tile key={t.id} t={t} />)}
-          {types.map((x) => {
-            const pic = x.L.find((t) => t.image);
-            return (
-              <Link key={x.name} className="tile" to={`${mHref(c.name)}&sub=${encodeURIComponent(x.name)}`}>
-                <span><em aria-hidden="true">{x.L[0].emoji || "🧸"}</em>{pic && <img src={pic.image} alt="" loading="lazy" referrerPolicy="no-referrer" onError={(e) => e.currentTarget.remove()} />}</span>
-                <b>{x.name} ›</b>
-              </Link>
-            );
-          })}
+
+/** Admin banners that have a fixed place on the page, by place name. */
+function usePlaced() {
+  const [map, setMap] = useState({});
+  useEffect(() => { api("/api/banners").then((l) => setMap(Object.fromEntries(l.filter((b) => b.placement && b.mediaType !== "VIDEO").map((b) => [b.placement, b])))).catch(() => {}); }, []);
+  return map;
+}
+
+/** "Banner with tiles" from admin: a wide photo, then up to six tiles from the category in the banner's link. */
+function MidBanner({ b, toys, tree, plain }) {
+  if (!b) return null;
+  const link = fixLink(b.linkUrl) || "/shop";
+  const cat = tree.find((c) => c.name === new URLSearchParams(link.split("?")[1] || "").get("cat"));
+  const types = (cat?.children || []).map((s) => {
+    const L = toys.filter((t) => t.category === cat.name && t.subCategory === s.name);
+    return L.length && { name: s.name, pic: L.find((t) => t.image)?.image, emoji: L[0].emoji, to: `${mHref(cat.name)}&sub=${encodeURIComponent(s.name)}` };
+  }).filter(Boolean);
+  const tiles = (cat ? types : tree.filter((c) => c.image).map((c) => ({ name: c.name, pic: c.image, to: mHref(c.name) }))).slice(0, 6);
+  const media = <picture>{b.mobileUrl && <source media="(max-width: 700px)" srcSet={b.mobileUrl} />}<img src={b.mediaUrl} alt={b.title} loading="lazy" referrerPolicy="no-referrer" /></picture>;
+  return (
+    <section className="mid">
+      {link.startsWith("/") ? <Link className="midpic" to={link}>{media}</Link> : <a className="midpic" href={link}>{media}</a>}
+      {!plain && tiles.length > 0 && (
+        <div className="midtiles">{tiles.map((x) => (
+          <Link key={x.name} className="tile" to={x.to}>
+            <span><em aria-hidden="true">{x.emoji || "🧸"}</em>{x.pic && <img src={x.pic} alt="" loading="lazy" referrerPolicy="no-referrer" onError={(e) => e.currentTarget.remove()} />}</span>
+            <b>{x.name} ›</b>
+          </Link>
+        ))}</div>
+      )}
+    </section>
+  );
+}
+
+/** One sliding row of product cards, all the same size, with previous and next arrows. */
+function Slider({ list, badge }) {
+  const track = useRef(null);
+  const move = (dir) => track.current.scrollBy({ left: dir * track.current.clientWidth, behavior: "smooth" });
+  return (
+    <div className="pslider">
+      <button className="parrow prev" aria-label="Previous toys" onClick={() => move(-1)}>‹</button>
+      <div className="ptrack" ref={track}>
+        {list.slice(0, 12).map((t) => (
+          <div className="pitem" key={t.id}>
+            {badge && <span className="pbadge">{badge}</span>}
+            <ToyCard toy={t} />
+          </div>
+        ))}
+      </div>
+      <button className="parrow next" aria-label="Next toys" onClick={() => move(1)}>›</button>
+    </div>
+  );
+}
+
+/** Tabbed slider plus two product rows. */
+function ProductRows({ toys, best, newest }) {
+  const sub = (name) => toys.filter((t) => t.subCategory === name);
+  const trending = toys.filter((t) => t.trending);
+  const tabs = [
+    ["New arrivals", newest, "/shop?view=new", "New arrival"],
+    ["Best sellers", best, "/shop?view=best", "Best seller"],
+    ["Birthday gifts", sub("Birthday Gifts"), "/shop?cat=Gifting&sub=Birthday%20Gifts"],
+    ["Return gifts", sub("Return Gifts"), "/shop?cat=Gifting&sub=Return%20Gifts"],
+    ["Trending", trending, "/shop?view=trending", "Trending"],
+  ].filter((t) => t[1].length);
+  const [pick, setPick] = useState("");
+  const tab = tabs.find((t) => t[0] === pick) || tabs[0];
+  const recommended = [...new Set([...best, ...trending, ...newest.slice().reverse()])];
+  const budget = toys.filter((t) => t.price <= 999);
+  if (!tab) return null;
+  return (
+    <>
+      <section id="perfect">
+        <h2>Find the perfect toy</h2>
+        <div className="ptabs">
+          {tabs.map((t) => <button key={t[0]} aria-pressed={t === tab} onClick={() => setPick(t[0])}>{t[0]}</button>)}
+          <Link to={tab[2]}>View all</Link>
         </div>
+        <Slider key={tab[0]} list={tab[1]} badge={tab[3]} />
       </section>
-    );
-  });
+      {[["recommended", "Recommended for you", recommended, "/shop"], ["under999", "Toys under ₹999", budget, "/shop?price=0-999"]].map(([id, title, list, to]) => list.length > 0 && (
+        <section id={id} key={id}>
+          <div className="phead"><h2>{title}</h2><Link to={to}>View all</Link></div>
+          <Slider list={list} />
+        </section>
+      ))}
+    </>
+  );
 }
 
 function Reels() {
@@ -169,18 +235,18 @@ function Offer() {
 const PRICE_TILES = [[499, "bear"], [699, "blocks"], [999, "car"], [1499, "rocket"]];
 
 function PriceTiles({ toys }) {
-  const used = new Set();
+  const { tree } = useStore();
+  const photos = usePhotos(toys, tree);
   return (
     <section id="budget">
       <h2>Shop by price</h2>
       <div className="ptiles">
         {PRICE_TILES.map(([max, pic]) => {
           const n = toys.filter((t) => t.price <= max).length;
-          const real = toys.filter((t) => t.price <= max && t.image).sort((a, b) => b.price - a.price).find((t) => !used.has(t.image));
-          if (real) used.add(real.image);
+          const real = photos[PRICE_TILES.findIndex((p) => p[0] === max) % (photos.length || 1)];
           return (
             <Link key={max} className={"ptile " + pic + (real ? " photo" : "")} to={`/shop?price=0-${max}`}>
-              <img src={real ? real.image : `/toys/${pic}.svg`} alt="" referrerPolicy="no-referrer" />
+              <img src={real || `/toys/${pic}.svg`} alt="" referrerPolicy="no-referrer" />
               <b>Under ₹{(max + 1).toLocaleString("en-IN")}</b>
               <small>{n} {n === 1 ? "toy" : "toys"}</small>
             </Link>
@@ -194,8 +260,13 @@ function PriceTiles({ toys }) {
 export default function Home() {
   const { toys, tree, loading, err, money } = useStore();
   const loc = useLocation();
-  const [shown, setShown] = useState(Infinity); // every toy is listed; photos load as you scroll
   const [allCats, setAllCats] = useState(false);
+  const [mids, setMids] = useState([]);
+  // any number of plain banners above a section, in the admin's order
+  const above = (spot) => mids.filter((b) => b.placement === "Above: " + spot).map((b) => <MidBanner key={b.id} b={b} toys={toys} tree={tree} plain />);
+  useEffect(() => { api("/api/banners").then((l) => setMids(l.filter((b) => (b.placement === "Section" || b.placement?.startsWith("Above: ")) && b.mediaType !== "VIDEO"))).catch(() => {}); }, []);
+  const placed = usePlaced();
+  const photos = usePhotos(toys, tree);
   const stocked = tree.filter((c) => toys.some((t) => t.category === c.name));
   useEffect(() => { if (loc.hash === "#offer" || loc.hash === "#newarr") document.getElementById(loc.hash.slice(1))?.scrollIntoView(); }, [loc.hash, loading]);
   const newest = useMemo(() => [...toys].sort((a, b) => b.id - a.id), [toys]);
@@ -203,11 +274,14 @@ export default function Home() {
   useEffect(() => { api("/api/toys/bestsellers").then(setBestIds).catch(() => {}); }, []);
   const best = bestIds.map((id) => toys.find((t) => t.id === id)).filter(Boolean).slice(0, 8);
   return (
-    <>
+    <div className="home">
       <Banners />
+      {above("Shop by price")}
       <PriceTiles toys={toys} />
+      <MidBanner b={mids.filter((b) => b.placement === "Section")[0]} toys={toys} tree={tree} />
       {err && <p style={{ textAlign: "center", color: "#c0260c", fontWeight: 600 }}>{err}</p>}
 
+      {above("Shop by category")}
       <section id="shelves">
         <h2>Shop by category</h2><span className="script">Pick a shelf and start exploring</span>
         <div className="cattiles">
@@ -232,6 +306,9 @@ export default function Home() {
         {stocked.length > 6 && <p style={{ textAlign: "center" }}><button className="btn" aria-expanded={allCats} onClick={() => setAllCats((v) => !v)}>{allCats ? "Show fewer" : "View all categories"}</button></p>}
       </section>
 
+      <MidBanner b={mids.filter((b) => b.placement === "Section")[1]} toys={toys} tree={tree} />
+
+      {above("Shop by age")}
       <section id="by-age">
         <h2>Shop by age</h2><span className="script">Choose the right toys for every stage of childhood</span>
         <div className="age-tiles">
@@ -239,7 +316,7 @@ export default function Home() {
             const count = toys.filter((toy) => matchesAgeGroup(toy, group)).length;
             const icons = ["🍼", "🧸", "🎨", "🧩", "🚀", "🎓"];
             return <Link key={group[0]} className="age-tile" to={`/shop?age=${ageKey(group)}`}>
-              <span className="age-icon" aria-hidden="true">{icons[index]}{(() => { const list = toys.filter((t) => t.image && matchesAgeGroup(t, group)); const p = list[index % (list.length || 1)]; return p && <img src={p.image} alt="" loading="lazy" referrerPolicy="no-referrer" onError={(e) => e.currentTarget.remove()} />; })()}</span>
+              <span className="age-icon" aria-hidden="true">{["👶", "🧒", "👧", "👦", "🧑", "🧑‍🎓"][index % 6]}{(placed["Age: " + group[0]]?.mediaUrl || photos.length > 0) && <img src={placed["Age: " + group[0]]?.mediaUrl || photos[(index + 2) % photos.length]} alt="" loading="lazy" referrerPolicy="no-referrer" />}</span>
               <b>{group[0]}</b>
               <small>{count} {count === 1 ? "toy" : "toys"} · Explore →</small>
             </Link>;
@@ -247,28 +324,19 @@ export default function Home() {
         </div>
       </section>
 
-      <CategoryRows toys={toys} tree={tree} />
+      {above("Picture boxes")}
+      <ProductRows toys={toys} best={best} newest={newest} />
+      {mids.filter((b) => b.placement === "Section").slice(2).map((b) => <MidBanner key={b.id} b={b} toys={toys} tree={tree} />)}
 
-      {best.length > 0 && (
-        <section id="bestsellers">
-          <h2>Best sellers</h2>
-          <div className="tiles">{best.slice(0, 6).map((t) => <Tile key={t.id} t={t} />)}</div>
-        </section>
-      )}
-
+      {above("Reels and offer")}
       <Reels />
 
-      <section id="newarr">
-        <h2>All toys</h2>
-        <div className="tiles">{newest.slice(0, shown).map((t) => <Tile key={t.id} t={t} />)}</div>
-        {newest.length > shown && <p style={{ textAlign: "center" }}><button className="btn" onClick={() => setShown((n) => n + 24)}>Show more toys</button></p>}
-      </section>
 
       <Offer />
 
       <div className="perks">
         <div><em>🚚</em>Fast delivery</div><div><em>🔒</em>Secure payment</div><div><em>🎁</em>Gift ready</div><div><em>🔁</em>Easy returns</div>
       </div>
-    </>
+    </div>
   );
 }

@@ -1698,5 +1698,141 @@
   "images": [
    "/demo/DEMO-100.jpg"
   ]
+ },
+ {
+  "sku": "DEMO-101",
+  "name": "Sample Colouring Kit Pack",
+  "brand": "Sample Brand A",
+  "category": "Gifting",
+  "subCategory": "Return Gifts",
+  "emoji": "🖍️",
+  "price": 299,
+  "mrp": 418,
+  "stock": 10,
+  "min": 3,
+  "max": 8,
+  "description": "Sample product. Replace the name, price, photos and stock before selling.",
+  "images": [
+   "/demo/DEMO-101.jpg"
+  ]
+ },
+ {
+  "sku": "DEMO-102",
+  "name": "Sample Mini Puzzle Pack",
+  "brand": "Sample Brand A",
+  "category": "Gifting",
+  "subCategory": "Return Gifts",
+  "emoji": "🧩",
+  "price": 449,
+  "mrp": 628,
+  "stock": 10,
+  "min": 3,
+  "max": 8,
+  "description": "Sample product. Replace the name, price, photos and stock before selling.",
+  "images": [
+   "/demo/DEMO-102.jpg"
+  ]
+ },
+ {
+  "sku": "DEMO-103",
+  "name": "Sample Craft Kit Pack",
+  "brand": "Sample Brand A",
+  "category": "Gifting",
+  "subCategory": "Return Gifts",
+  "emoji": "✂️",
+  "price": 599,
+  "mrp": 838,
+  "stock": 10,
+  "min": 3,
+  "max": 8,
+  "description": "Sample product. Replace the name, price, photos and stock before selling.",
+  "images": [
+   "/demo/DEMO-103.jpg"
+  ]
+ },
+ {
+  "sku": "DEMO-104",
+  "name": "Sample Spinning Top Pack",
+  "brand": "Sample Brand A",
+  "category": "Gifting",
+  "subCategory": "Return Gifts",
+  "emoji": "🪀",
+  "price": 249,
+  "mrp": 348,
+  "stock": 10,
+  "min": 3,
+  "max": 8,
+  "description": "Sample product. Replace the name, price, photos and stock before selling.",
+  "images": [
+   "/demo/DEMO-104.jpg"
+  ]
+ },
+ {
+  "sku": "DEMO-105",
+  "name": "Sample Teddy Gift Box",
+  "brand": "Sample Brand A",
+  "category": "Gifting",
+  "subCategory": "Birthday Gifts",
+  "emoji": "🧸",
+  "price": 899,
+  "mrp": 1258,
+  "stock": 10,
+  "min": 3,
+  "max": 8,
+  "description": "Sample product. Replace the name, price, photos and stock before selling.",
+  "images": [
+   "/demo/DEMO-105.jpg"
+  ]
+ },
+ {
+  "sku": "DEMO-106",
+  "name": "Sample Building Gift Set",
+  "brand": "Sample Brand A",
+  "category": "Gifting",
+  "subCategory": "Birthday Gifts",
+  "emoji": "🏰",
+  "price": 1299,
+  "mrp": 1818,
+  "stock": 10,
+  "min": 3,
+  "max": 8,
+  "description": "Sample product. Replace the name, price, photos and stock before selling.",
+  "images": [
+   "/demo/DEMO-106.jpg"
+  ]
+ },
+ {
+  "sku": "DEMO-107",
+  "name": "Sample Art Gift Hamper",
+  "brand": "Sample Brand A",
+  "category": "Gifting",
+  "subCategory": "Birthday Gifts",
+  "emoji": "🎨",
+  "price": 999,
+  "mrp": 1398,
+  "stock": 10,
+  "min": 3,
+  "max": 8,
+  "description": "Sample product. Replace the name, price, photos and stock before selling.",
+  "images": [
+   "/demo/DEMO-107.jpg"
+  ]
+ },
+ {
+  "sku": "DEMO-108",
+  "name": "Sample Train Gift Set",
+  "brand": "Sample Brand A",
+  "category": "Gifting",
+  "subCategory": "Birthday Gifts",
+  "emoji": "🚂",
+  "price": 1499,
+  "mrp": 2098,
+  "stock": 10,
+  "min": 3,
+  "max": 8,
+  "description": "Sample product. Replace the name, price, photos and stock before selling.",
+  "images": [
+   "/demo/DEMO-108.jpg"
+  ]
  }
 ]
