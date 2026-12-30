@@ -1131,3 +1131,10 @@ h2{text-transform:none;letter-spacing:0;font-size:1.8rem;margin-bottom:6px}
 .parrow.prev{left:-12px}.parrow.next{right:-12px}
 @media(max-width:1000px){.pitem{flex-basis:calc((100% - 32px)/3)}}
 @media(max-width:700px){.pitem{flex-basis:calc((100% - 10px)/2)}.ptrack{gap:10px}.parrow{display:none}}
+.home .ptile b{position:absolute;width:1px;height:1px;overflow:hidden;clip-path:inset(50%)}
+.home .ptile.photo img{margin-bottom:6px}
+
+/* one pair of buying colours everywhere: add to bag red, buy and pay yellow */
+button.add:not(.buy):not(:disabled),button.addbag:not(:disabled){background:#c9353b!important;background-image:none!important;color:#fff!important;border-color:#c9353b!important}
+button.add.buy:not(:disabled),button.buynow:not(:disabled),button.pay:not(:disabled),a.pay,button.paybtn:not(:disabled){background:#ffca28!important;background-image:none!important;color:#17214d!important;border-color:#ffca28!important}
+button.add:not(:disabled):hover,button.addbag:not(:disabled):hover,button.buynow:not(:disabled):hover,button.pay:not(:disabled):hover,a.pay:hover,button.paybtn:hover{filter:brightness(.92)}

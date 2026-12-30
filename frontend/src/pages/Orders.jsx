@@ -138,7 +138,7 @@ export default function Orders() {
                   <div className="r tot"><span>Total</span><span>{inr(o.total)}</span></div>
                   <p className="note2">{o.paymentMethod === "COD" ? "Cash on delivery" : o.status === "PAYMENT_PENDING" ? "Online payment pending" : o.status === "CANCELLED" ? "Online payment" : "Paid online"} · Deliver to {o.name}, {o.address}, {o.city} {o.pincode}</p>
 
-                  {o.paymentMethod === "ONLINE" && o.status === "PAYMENT_PENDING" && <p><button className="btn" onClick={() => payNow(o)}>Pay now {inr(o.total)}</button></p>}
+                  {o.paymentMethod === "ONLINE" && o.status === "PAYMENT_PENDING" && <p><button className="btn paybtn" onClick={() => payNow(o)}>Pay now {inr(o.total)}</button></p>}
                   {(o.status === "PLACED" || o.status === "PAYMENT_PENDING") && <p><button className="btn ghost" onClick={() => cancelOrder(o)}>Cancel order</button></p>}
                   {msg[o.id] && <p className="rerr">{msg[o.id]}</p>}
                   {o.trackingNo && <p>🚚 {o.courierName ? o.courierName + " · " : ""}Tracking number: <b>{o.trackingNo}</b>{o.shipmentStatus ? " · " + o.shipmentStatus : ""}{o.trackUrl && <> · <a href={o.trackUrl} target="_blank" rel="noopener noreferrer">Track your parcel</a></>}</p>}

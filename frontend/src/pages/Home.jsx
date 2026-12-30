@@ -235,18 +235,16 @@ function Offer() {
 const PRICE_TILES = [[499, "bear"], [699, "blocks"], [999, "car"], [1499, "rocket"]];
 
 function PriceTiles({ toys }) {
-  const { tree } = useStore();
-  const photos = usePhotos(toys, tree);
+  const placed = usePlaced();
   return (
     <section id="budget">
       <h2>Shop by price</h2>
       <div className="ptiles">
         {PRICE_TILES.map(([max, pic]) => {
           const n = toys.filter((t) => t.price <= max).length;
-          const real = photos[PRICE_TILES.findIndex((p) => p[0] === max) % (photos.length || 1)];
           return (
-            <Link key={max} className={"ptile " + pic + (real ? " photo" : "")} to={`/shop?price=0-${max}`}>
-              <img src={real || `/toys/${pic}.svg`} alt="" referrerPolicy="no-referrer" />
+            <Link key={max} className={"ptile " + pic + " photo"} to={`/shop?price=0-${max}`}>
+              <img src={placed["Price: " + max]?.mediaUrl || `/price/${max}.jpg`} alt="" referrerPolicy="no-referrer" />
               <b>Under ₹{(max + 1).toLocaleString("en-IN")}</b>
               <small>{n} {n === 1 ? "toy" : "toys"}</small>
             </Link>

@@ -106,7 +106,7 @@ export default function ToyDetail() {
           {!sold && <p className="note2">{buyMax < maxPerToy ? `Only ${buyMax} available, so you can buy ${buyMax === 1 ? "1" : "up to " + buyMax}` : `You can buy up to ${maxPerToy} of each toy`}{inBag > 0 ? ` · ${inBag} already in your bag` : ""}.</p>}
           <div className="buy">
             <span className="qty"><button aria-label="Less" onClick={() => setQty((q) => Math.max(1, q - 1))}>−</button> <b>{Math.max(1, Math.min(qty, room || 1))}</b> <button aria-label="More" disabled={qty >= room} onClick={() => setQty((q) => Math.min(Math.max(1, room), q + 1))}>+</button></span>
-            <button className="btn" disabled={sold || room <= 0} onClick={() => { add(t.id, Math.min(qty, room), chosen && chosen.name); setQty(1); setDrawer(true); }}>{sold ? "Sold out" : room <= 0 ? (cap < maxPerToy ? "All available in bag" : `Max ${maxPerToy} in bag`) : "Add to bag"}</button>
+            <button className="btn addbag" disabled={sold || room <= 0} onClick={() => { add(t.id, Math.min(qty, room), chosen && chosen.name); setQty(1); setDrawer(true); }}>{sold ? "Sold out" : room <= 0 ? (cap < maxPerToy ? "All available in bag" : `Max ${maxPerToy} in bag`) : "Add to bag"}</button>
             <button className="btn buynow" disabled={sold || (room <= 0 && inBag <= 0)} onClick={() => { if (room > 0) add(t.id, Math.min(qty, room), chosen && chosen.name); nav("/bag"); }}>Buy now</button>
             <button className="heart in" aria-pressed={wish.includes(t.id)} aria-label="Wishlist" onClick={() => toggleWish(t.id)}>♥</button>
           </div>
