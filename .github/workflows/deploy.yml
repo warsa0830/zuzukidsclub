@@ -4,7 +4,7 @@ name: Deploy ZuzuKidsClub
 
 on:
   push:
-    branches: [main]
+    branches: []
   workflow_dispatch:        # lets you press "Run workflow" by hand
 
 concurrency:
